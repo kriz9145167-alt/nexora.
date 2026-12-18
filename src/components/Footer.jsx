@@ -27,6 +27,14 @@ export default function Footer({ onNavigate, onCallClick, onEmailClick }) {
             WhatsApp
           </a>
           <span>·</span>
+          <a
+            href={CONTACT_INFO.instagramHref}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Instagram
+          </a>
+          <span>·</span>
           <a href={CONTACT_INFO.phoneHref} onClick={onCallClick}>
             {CONTACT_INFO.phoneDisplay}
           </a>

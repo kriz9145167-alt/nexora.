@@ -95,6 +95,14 @@ export default function ContactSection({ onCallClick, onEmailClick }) {
         >
           Email {CONTACT_INFO.email} <span>↗</span>
         </a>
+        <a
+          href={CONTACT_INFO.instagramHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="nav-cta"
+        >
+          Instagram <span>↗</span>
+        </a>
       </div>
 
       <div className="contact-details">
@@ -157,7 +165,18 @@ export default function ContactSection({ onCallClick, onEmailClick }) {
           <small>Opens Gmail or copies email address</small>
         </div>
 
-        <div className="contact-card">
+        <a
+          href={CONTACT_INFO.instagramHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="contact-card"
+        >
+          <span className="section-label">INSTAGRAM</span>
+          <strong>{CONTACT_INFO.instagramHandle}</strong>
+          <small>Follow &amp; message us on Instagram</small>
+        </a>
+
+        <div className="contact-card contact-card-wide">
           <span className="section-label">STUDIO</span>
           <strong>{CONTACT_INFO.location}</strong>
           <small>Available for projects worldwide</small>

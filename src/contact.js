@@ -27,6 +27,9 @@ export const CONTACT_INFO = {
   email: EMAIL_ADDRESS,
   emailHref: buildMailtoUrl(),
   gmailHref: buildGmailUrl(),
+  instagramHandle: "@nexora_digital._studio",
+  instagramHref:
+    "https://www.instagram.com/nexora_digital._studio?evlk=MXRwaHIzcHE5Z2pzNw==",
   location: "TVM, India",
   studioTag: "TVM, INDIA · EST. 2026",
 };

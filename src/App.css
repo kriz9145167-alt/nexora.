@@ -720,6 +720,10 @@ a.contact-card:hover {
   color: #827669;
 }
 
+.contact-card-wide {
+  grid-column: 1 / -1;
+}
+
 .contact-form {
   margin-top: 28px;
   padding: 28px;
